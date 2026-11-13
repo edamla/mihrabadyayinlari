@@ -31,7 +31,7 @@ odatvkitap: #"https://www.odatvkitap.com.tr"
 bkmkitap: #"https://www.bkmkitap.com/abdulhamidin-kurtlarla-dansi-578226"
 amazontr: #"https://www.amazon.com.tr"
 dkitap: "https://www.dkitap.com/abdulhamidin-kalkinma-hamlesi-modern-turkiyenin-gizli-mimari"
-damlayayinevi: "https://www.damlayayinevi.com.tr/abdulhamid-in-kalkinma-hamlesi-modern-turkiye-nin-gizli-mimari"
+damlayayinevi: "https://www.damlayayinevi.com.tr/abdulhamidin-kalkinma-hamlesi-modern-turkiyenin-gizli-mimari"
 
 # For adding excerpt add <!--more--> and break the line
 ---

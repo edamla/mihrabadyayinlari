@@ -31,7 +31,7 @@ odatvkitap: #"https://www.odatvkitap.com.tr"
 bkmkitap: #"https://www.bkmkitap.com/abdulhamidin-kurtlarla-dansi-578226"
 amazontr: #"https://www.amazon.com.tr"
 dkitap: #"https://www.dkitap.com/yasamak-odev-yasatmak-ibadet-selcuklu-ve-osmanlinin-insani-yonetim-ilkesi"
-damlayayinevi: "https://www.damlayayinevi.com.tr/ozgur-kudus-un-sifresi-selahaddin-eyyubi"
+damlayayinevi: "https://www.damlayayinevi.com.tr/ozgur-kudusun-sifresi-selahaddin-eyyubi"
 
 # For adding excerpt add <!--more--> and break the line
 ---

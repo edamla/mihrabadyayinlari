@@ -31,7 +31,7 @@ odatvkitap: #"https://www.odatvkitap.com.tr"
 bkmkitap: #"https://www.bkmkitap.com/abdulhamidin-kurtlarla-dansi-578226"
 amazontr: #"https://www.amazon.com.tr"
 dkitap: "https://www.dkitap.com/kutul-amare-osmanlinin-son-zaferi"
-damlayayinevi: "https://dev.damlayayinevi.com.tr/kut-ul-amare-osmanli-nin-son-zaferi"
+damlayayinevi: "https://www.damlayayinevi.com.tr/kutul-amare-osmanlinin-son-zaferi"
 
 # For adding excerpt add <!--more--> and break the line
 ---

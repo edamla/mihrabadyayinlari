@@ -15,7 +15,7 @@ bestseller: false
 # Book attributes
 ean: 9786057471666
 languages: ["Türkçe"]
- page: 128
+page: 128
 size: "13,5x21cm"
 # publishnumber: 65
 cover: "Karton"
