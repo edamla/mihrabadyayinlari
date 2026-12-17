@@ -12,7 +12,7 @@
 
         <div class="base" id="base">
             {% for slide in site.data.slider %}
-            <div class="item w-100 img img-{{forloop.index}}">
+            <div class="item img img-{{forloop.index}}">
                     {% if slide.href contains 'search:' %}
                     {% assign search_term = slide.href | remove: 'search:' %}
                     <a href="javascript:void(0);" onclick="lunr_search('{{ search_term }}'); return false;">
@@ -37,7 +37,7 @@
   var slider = tns({
     container: '.base',
     items: 1,
-    autoWidth: true,
+    autoWidth: false,
     slideBy: 'page',
     mouseDrag: true,
     swipeAngle: false,
